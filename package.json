@@ -1,0 +1,28 @@
+{
+  "name": "real-estate-registry-web3",
+  "version": "1.0.0",
+  "description": "Web3 real estate registry and marketplace with property history, document access control, and ownership transfers.",
+  "type": "module",
+  "scripts": {
+    "compile": "hardhat compile",
+    "node": "hardhat node",
+    "deploy:localhost": "hardhat run scripts/deploy.ts --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.ts --network sepolia",
+    "demo": "hardhat run scripts/demo.ts",
+    "serve:frontend": "node scripts/serve-frontend.mjs"
+  },
+  "keywords": ["solidity", "hardhat", "web3", "real-estate", "marketplace"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "ethers": "^6.16.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^4.0.7",
+    "@types/node": "^25.6.0",
+    "hardhat": "^3.3.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  }
+}
